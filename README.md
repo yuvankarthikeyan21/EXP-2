@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 2 – OCC AND LOAD CHARACTERISTICS OF D.C. SHUNT GENERATOR
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** | YuvanKarthikeyan S | **Reg. No.:** |26012350 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |3/12/2026 | **Batch / Section:** |19EE305-260J102 |
 
 ---
 
@@ -55,10 +55,8 @@ To conduct the open circuit and load test on a D.C. shunt generator and to obtai
 7. The motor is switched off using DPST switch 1 after bringing all the rheostats to their initial positions.
 
 ## CIRCUIT DIAGRAM
-
-*[ Insert the circuit diagram here ]*
-
-**Figure 1:** Circuit diagram for OCC and load test of D.C. shunt generator
+<img width="660" height="345" alt="Screenshot 2026-10-25 151851" src="https://github.com/user-attachments/assets/6f8d1598-2961-4e1a-8d17-6e16613ee6d6" />
+<img width="452" height="812" alt="Screenshot 2026-10-25 151928" src="https://github.com/user-attachments/assets/1929ae20-d466-406f-8e76-ac477a72d037" />
 
 ## SIMULATION USING VIRTUAL LAB (IIT ROORKEE)
 
@@ -66,15 +64,22 @@ Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee)
 
 ### A. Open circuit test – simulation
 
-*[ Paste the Virtual Lab OCC simulation screenshot here ]*
+Open circuit characteristics
 
-**Figure 2:** Virtual Lab simulation – open circuit test
+<img width="1422" height="757" alt="Screenshot 2026-11-12 152945" src="https://github.com/user-attachments/assets/9defc742-4de8-41b3-9870-9740ad147b3a" />
+<img width="777" height="361" alt="Screenshot 2026-11-12 153002" src="https://github.com/user-attachments/assets/b3336034-7a64-4cad-b6d6-2f4364718b5f" />
+<img width="408" height="375" alt="Screenshot 2026-11-12 152953" src="https://github.com/user-attachments/assets/70b6d184-ea2b-44d8-8233-498b7707d4d2" />
+
 
 ### B. Load test – simulation
 
-*[ Paste the Virtual Lab load test simulation screenshot here ]*
+Load Characteristics:
 
-**Figure 3:** Virtual Lab simulation – load test
+<img width="1493" height="738" alt="Screenshot 2026-11-12 154105" src="https://github.com/user-attachments/assets/87b55241-8656-4b21-b456-93eb904d80aa" />
+<img width="1641" height="516" alt="Screenshot 2026-11-12 154142" src="https://github.com/user-attachments/assets/04fc0afa-9ce2-4911-8077-1c5749cad172" />
+
+<img width="337" height="282" alt="Screenshot 2026-11-12 154119" src="https://github.com/user-attachments/assets/a3004ded-0bcf-453b-8782-9ca258eadcdc" />
+
 
 ## TABULATION
 
@@ -82,27 +87,27 @@ Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee)
 
 | S. No. | Field current If (A) | Generated EMF Eg (V) |
 |:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
+| 1 |0 |0 |
+| 2 | 0.16|115 |
+| 3 | 0.18|120 |
+| 4 | 0.21|129 |
+| 5 |0.23 |133 |
+| 6 |0.24 | 135|
+| 7 |0.28 |138 |
+| 8 | 0.30|141 |
 
 ### B. Load test
 
 | S. No. | Load current IL (A) | Load voltage VL (V) |
 |:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
+| 1 |1.2 |220 |
+| 2 | 3.2| 208|
+| 3 | 5.5| 200|
+| 4 | 7|195 |
+| 5 | 10.2|184 |
+| 6 |11 |179 |
+| 7 |12.7 |176 |
+| 8 |13.2 |181 |
 
 ## FORMULA
 
@@ -111,18 +116,12 @@ Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee)
 Eg – generated EMF (V); VL – terminal (load) voltage (V); Ia – armature current (A); IL – load current (A); If – field current (A); Ra – armature resistance (Ω).
 
 ## MODEL GRAPH
+## A. open circuit characteristics ( If vs Eg)
 
-### A. Open circuit characteristics (If vs Eg)
 
-*[ Paste / draw the OCC graph here ]*
-
-**Figure 4:** Open circuit characteristics
-
-### B. Load characteristics (IL vs VL)
-
-*[ Paste / draw the load characteristics graph here ]*
-
-**Figure 5:** Load characteristics
+<img width="983" height="1280" alt="image" src="https://github.com/user-attachments/assets/8ad81099-ee86-40bd-be56-5822b7d36f48" />
+## B. Load characteristics (IL vs VL)
+<img width="983" height="1280" alt="image" src="https://github.com/user-attachments/assets/8ad81099-ee86-40bd-be56-5822b7d36f48" />
 
 ## RESULT
 
